@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Linux as an alternative to mac for work on Antoni Karasavov</title>
-		<link>https://example.org/series/linux-as-an-alternative-to-mac-for-work/</link>
+		<link>https://www.tonkata.com/series/linux-as-an-alternative-to-mac-for-work/</link>
 		<description>Recent content in Linux as an alternative to mac for work on Antoni Karasavov</description>
 		<generator>Hugo</generator>
 		<language>en-gb</language>
@@ -12,20 +12,20 @@
 		
 			<lastBuildDate>Wed, 20 May 2020 17:23:17 +0100</lastBuildDate>
 		
-			<atom:link href="https://example.org/series/linux-as-an-alternative-to-mac-for-work/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://www.tonkata.com/series/linux-as-an-alternative-to-mac-for-work/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Ghetto Brightness Control</title>
-				<link>https://example.org/posts/ghetto-brightness-control/</link>
+				<link>https://www.tonkata.com/posts/ghetto-brightness-control/</link>
 				<pubDate>Wed, 20 May 2020 17:23:17 +0100</pubDate>
-				<guid>https://example.org/posts/ghetto-brightness-control/</guid>
+				<guid>https://www.tonkata.com/posts/ghetto-brightness-control/</guid>
 				<description>&lt;p&gt;This is the second post in the series where I&amp;rsquo;m trying to switch away from the mac for a while.&lt;/p&gt;&#xA;&lt;p&gt;One of the things I miss is the ability to adjust brightness of my monitor with the multimedia keyboard keys. When at home, my mac is usually hooked up to a 22&amp;quot; LG UltraFine, which controls its brightness automatically based on the ambient light sensor on the laptop, or I could adjust it by holding &lt;code&gt;ctrl&lt;/code&gt; and using the brigthness keys on my MX Keys keyboard. If I plug the laptop into my Dell (which is usually hooked to the Linux desktop), I then use a tiny tool called &lt;a href=&#34;https://github.com/MonitorControl/MonitorControl&#34;&gt;MonitorControl&lt;/a&gt; to control the brightness with the multimedia keys. I can&amp;rsquo;t do that on the Linux desktop.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Development setup on Linux</title>
-				<link>https://example.org/posts/linux-dev-setup/</link>
+				<link>https://www.tonkata.com/posts/linux-dev-setup/</link>
 				<pubDate>Sun, 19 Apr 2020 00:25:04 +0100</pubDate>
-				<guid>https://example.org/posts/linux-dev-setup/</guid>
-				<description>&lt;p&gt;I recently bought a &lt;a href=&#34;https://example.org/posts/asrock-a300/&#34;&gt;new computer&lt;/a&gt;. I couldn&amp;rsquo;t have timed it better even if I wanted to. My everyday laptop has started exhibiting the &lt;a href=&#34;https://www.macrumors.com/guide/butterfly-keyboard-issues/&#34;&gt;notorious keyboard problem&lt;/a&gt; and brought my productivity down to that of a goldfish. Off to the Apple Store to get it sorted (more on that in a future post) and on with setting up a Linux on my new workstation.&lt;/p&gt;&#xA;&lt;p&gt;Last time I tried this exercise was about a decade ago, so stepping into unfamiliar territory I went for something popular - Pop OS!. It&amp;rsquo;s based on Ubuntu, developed by System76, which I have huge respect for, and well suited for software development. Software such as &lt;a href=&#34;https://github.com/alacritty/alacritty&#34;&gt;Alacritty&lt;/a&gt; (which I use on the mac as well) is available from the native package manager. Neat!&lt;/p&gt;</description>
+				<guid>https://www.tonkata.com/posts/linux-dev-setup/</guid>
+				<description>&lt;p&gt;I recently bought a &lt;a href=&#34;https://www.tonkata.com/posts/asrock-a300/&#34;&gt;new computer&lt;/a&gt;. I couldn&amp;rsquo;t have timed it better even if I wanted to. My everyday laptop has started exhibiting the &lt;a href=&#34;https://www.macrumors.com/guide/butterfly-keyboard-issues/&#34;&gt;notorious keyboard problem&lt;/a&gt; and brought my productivity down to that of a goldfish. Off to the Apple Store to get it sorted (more on that in a future post) and on with setting up a Linux on my new workstation.&lt;/p&gt;&#xA;&lt;p&gt;Last time I tried this exercise was about a decade ago, so stepping into unfamiliar territory I went for something popular - Pop OS!. It&amp;rsquo;s based on Ubuntu, developed by System76, which I have huge respect for, and well suited for software development. Software such as &lt;a href=&#34;https://github.com/alacritty/alacritty&#34;&gt;Alacritty&lt;/a&gt; (which I use on the mac as well) is available from the native package manager. Neat!&lt;/p&gt;</description>
 			</item>
 	</channel>
 </rss>

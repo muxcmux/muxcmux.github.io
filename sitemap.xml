@@ -2,49 +2,49 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://example.org/posts/</loc>
+    <loc>https://www.tonkata.com/posts/</loc>
     <lastmod>2023-07-14T15:57:04+01:00</lastmod>
   </url><url>
-    <loc>https://example.org/posts/what-the-bleep/</loc>
+    <loc>https://www.tonkata.com/posts/what-the-bleep/</loc>
     <lastmod>2023-07-14T15:57:04+01:00</lastmod>
   </url><url>
-    <loc>https://example.org/posts/monitors/</loc>
+    <loc>https://www.tonkata.com/posts/monitors/</loc>
     <lastmod>2023-06-08T14:57:04+01:00</lastmod>
   </url><url>
-    <loc>https://example.org/posts/keyboards/</loc>
+    <loc>https://www.tonkata.com/posts/keyboards/</loc>
     <lastmod>2023-04-21T14:25:04+01:00</lastmod>
   </url><url>
-    <loc>https://example.org/posts/besedka-0-3/</loc>
+    <loc>https://www.tonkata.com/posts/besedka-0-3/</loc>
     <lastmod>2023-02-17T14:25:04+01:00</lastmod>
   </url><url>
-    <loc>https://example.org/posts/i-meid-dis-a-commenting-widget-in-rust/</loc>
+    <loc>https://www.tonkata.com/posts/i-meid-dis-a-commenting-widget-in-rust/</loc>
     <lastmod>2022-12-25T00:25:04+01:00</lastmod>
   </url><url>
-    <loc>https://example.org/posts/how-to-not-hire-a-software-engineering-contractor/</loc>
+    <loc>https://www.tonkata.com/posts/how-to-not-hire-a-software-engineering-contractor/</loc>
     <lastmod>2021-02-01T15:26:06+00:00</lastmod>
   </url><url>
-    <loc>https://example.org/posts/xpoz-an-api-for-apple-photos-app/</loc>
+    <loc>https://www.tonkata.com/posts/xpoz-an-api-for-apple-photos-app/</loc>
     <lastmod>2021-01-01T01:19:00+01:00</lastmod>
   </url><url>
-    <loc>https://example.org/work/</loc>
+    <loc>https://www.tonkata.com/work/</loc>
     <lastmod>2020-06-26T16:56:41+01:00</lastmod>
   </url><url>
-    <loc>https://example.org/</loc>
+    <loc>https://www.tonkata.com/</loc>
     <lastmod>2020-06-26T12:40:19+01:00</lastmod>
   </url><url>
-    <loc>https://example.org/posts/ghetto-brightness-control/</loc>
+    <loc>https://www.tonkata.com/posts/ghetto-brightness-control/</loc>
     <lastmod>2020-05-20T17:23:17+01:00</lastmod>
   </url><url>
-    <loc>https://example.org/series/linux-as-an-alternative-to-mac-for-work/</loc>
+    <loc>https://www.tonkata.com/series/linux-as-an-alternative-to-mac-for-work/</loc>
     <lastmod>2020-05-20T17:23:17+01:00</lastmod>
   </url><url>
-    <loc>https://example.org/posts/linux-dev-setup/</loc>
+    <loc>https://www.tonkata.com/posts/linux-dev-setup/</loc>
     <lastmod>2020-04-19T00:25:04+01:00</lastmod>
   </url><url>
-    <loc>https://example.org/posts/asrock-a300/</loc>
+    <loc>https://www.tonkata.com/posts/asrock-a300/</loc>
     <lastmod>2020-04-08T23:44:15+01:00</lastmod>
   </url><url>
-    <loc>https://example.org/posts/apple-photos/</loc>
+    <loc>https://www.tonkata.com/posts/apple-photos/</loc>
     <lastmod>2020-01-06T01:19:00+01:00</lastmod>
   </url>
 </urlset>
